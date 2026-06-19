@@ -2,7 +2,7 @@
 
 <div>
   <img  src="https://skillicons.dev/icons?i=html" />
-  <img  src="https://skillicons.dev/icons?i=typescript" />
+  <img  src="https://skillicons.dev/icons?i=js" />
   <img  src="https://skillicons.dev/icons?i=tailwind" />
   <img  src="https://skillicons.dev/icons?i=php" />
 </div>
